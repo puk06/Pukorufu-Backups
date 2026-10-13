@@ -6,7 +6,7 @@
 # 言語
 
 ## C#
-名前: C# Dev Tools (C# Dev Kitの代わりにこれ使おうね。神だよ)
+名前: C# Dev Tools (C# Dev Kitの代わりにこれ使おうね。神だよ。→ F5でデバッグ入るやつに慣れすぎて、Dev Kit使ってたりする)
 ID: JakubKozera.csharp-dev-tools
 説明: Enhanced development tools for C# and .NET in VS Code
 バージョン: 1.9.11
