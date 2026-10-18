@@ -41,7 +41,7 @@ ID: kreativ-software.csharpextensions
 パブリッシャー: JosKreativ
 VS Marketplace リンク: https://marketplace.visualstudio.com/items?itemName=kreativ-software.csharpextensions
 
-名前: C# Dev Kit (普段は無効化してます)
+名前: C# Dev Kit
 ID: ms-dotnettools.csdevkit
 説明: Official C# extension from Microsoft
 バージョン: 1.80.7
@@ -254,7 +254,7 @@ ID: chrmarti.regex
 パブリッシャー: Christof Marti
 VS Marketplace リンク: https://marketplace.visualstudio.com/items?itemName=chrmarti.regex
 
-名前: SonarQube for IDE
+名前: SonarQube for IDE (めちゃくちゃメモリ消費すごいんで、Unity開発のときとかは使うの辞めたほうが良いかも。まあ別になくても開発はできる）
 ID: SonarSource.sonarlint-vscode
 説明: Advanced linter to detect & fix coding issues locally in JS/TS, Python, Java, C#, C/C++, Go, PHP.  Use with SonarQube (Server, Cloud) for optimal team performance.
 バージョン: 4.35.1
