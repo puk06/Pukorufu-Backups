@@ -1,0 +1,6 @@
+# Wayle configuration file
+
+# Notification Popup Monitor
+
+[modules.notifications]
+popup-monitor = "DP-2"
