@@ -144,7 +144,8 @@ hl.config({
         kb_options  = "caps:none", -- CapsLock を無効化
         kb_rules    = "",
         follow_mouse = 0,          -- マウス移動でフォーカスを切り替えない
-        sensitivity  = -0.75,
+        sensitivity  = -0.85,
+        accel_profile = adaptive,
         touchpad = {
             natural_scroll = false,
         },
@@ -155,6 +156,14 @@ hl.config({
             bar_text_size = 14,
             bar_text_font = "JetBrainsMono Nerd Font",
         },
+        overview = {
+            panelColor = "#1e1e2e",
+            panelBorderColor = "#cba6f7",
+            workspaceActiveBackground = "rgba(49, 50, 68, 0.8)",
+            workspaceActiveBorder = "rgb(203, 166, 247)",
+            onBottom = false,
+            autoDrag = true,
+        }
     },
 })
 
@@ -421,6 +430,11 @@ hl.bind(mainMod .. " + F1", hl.dsp.exec_cmd("grim -o \"$(hyprctl -j monitors | j
 
 -- クリップボード履歴
 hl.bind("SUPER + V", hl.dsp.exec_cmd("cliphist list | wofi --dmenu | cliphist decode | wl-copy"))
+
+-- Hyprspace
+hl.bind(mainMod .. " + TAB", function(arg)
+    hl.plugin.overview.toggle(arg)
+end)
 
 ----------------------
 ---- WINDOW RULES ----
